@@ -1,0 +1,11 @@
+geek_dbt_tut:
+  outputs:
+    dev:
+      catalog: dbt_tut_dev
+      host: dbc-d16fbfa7-d7ac.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/d128848fedf1c1d6
+      schema: default
+      threads: 1
+      token: dapid68af7c1e06c58218ff71ea33b28c194
+      type: databricks
+  target: dev
