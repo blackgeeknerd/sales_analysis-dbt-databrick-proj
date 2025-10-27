@@ -6,6 +6,6 @@ geek_dbt_tut:
       http_path: /sql/1.0/warehouses/d128848fedf1c1d6
       schema: default
       threads: 1
-      token: dapid68af7c1e06c58218ff71ea33b28c194
+      token: "dapi2b34aee4c17551aa4a3149b2fecf1c3f"
       type: databricks
   target: dev
