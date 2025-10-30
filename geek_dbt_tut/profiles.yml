@@ -8,4 +8,13 @@ geek_dbt_tut:
       threads: 1
       token: "dapi2b34aee4c17551aa4a3149b2fecf1c3f"
       type: databricks
+    prod:
+      catalog: dbt_tut_prod
+      host: dbc-d16fbfa7-d7ac.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/d128848fedf1c1d6
+      schema: default
+      threads: 1
+      token: "dapi2b34aee4c17551aa4a3149b2fecf1c3f"
+      type: databricks
   target: dev
+    
